@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <title>fading淡入淡出效果</title>
+</head>
+<style>
+    div {
+        width: 150px;
+        line-height: 150px;
+        text-align: center;
+
+    }
+
+    .box1 {
+        display: none;
+        background-color: beige;
+    }
+
+    .box2 {
+        background-color: aqua;
+    }
+
+    .box3 {
+        background-color: azure;
+    }
+
+    .box4 {
+        background-color: orange;
+    }
+</style>
+
+<body>
+    <button>click</button>
+    <!-- 快速生長的咒語：div.box$*4 -->
+    <div class="box1">fadeIn</div>
+    <div class="box2">fadeOut</div>
+    <div class="box3">fadeToggle</div>
+    <div class="box4">fadeTo</div>
+
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script>
+
+        $(function () {
+            $('button').click(function () {
+
+                $('.box1').fadeIn(2000);
+                $('.box2').fadeOut("slow");
+                $('.box3').fadeToggle("fast");
+                $('.box4').fadeTo('', 0.5); //參數1:速度 參數2:透明度
+
+            });
+        });
+
+
+    </script>
+</body>
+
+</html>
